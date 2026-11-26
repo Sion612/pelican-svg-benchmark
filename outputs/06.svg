@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900" height="620" viewBox="0 0 900 620"
+     role="img" aria-labelledby="title description" xml:lang="zh-CN">
+  <title id="title">骑自行车的鹈鹕</title>
+  <desc id="description">一只长着橙色大嘴和脚蹼的白鹈鹕扶着车把，蹬着青绿色自行车沿海边骑行。</desc>
+
+  <defs>
+    <linearGradient id="sky" x2="0%" y2="100%">
+      <stop stop-color="#d8eee9"/>
+      <stop offset="100%" stop-color="#fff5db"/>
+    </linearGradient>
+    <linearGradient id="plumage" x2="30%" y2="100%">
+      <stop stop-color="#fffef6"/>
+      <stop offset="62%" stop-color="#fff9e9"/>
+      <stop offset="100%" stop-color="#d4e4db"/>
+    </linearGradient>
+    <linearGradient id="wing-feathers" x2="15%" y2="100%">
+      <stop stop-color="#fffdf1"/>
+      <stop offset="100%" stop-color="#c0d8d4"/>
+    </linearGradient>
+    <linearGradient id="bill" x2="12%" y2="100%">
+      <stop stop-color="#ffe09a"/>
+      <stop offset="100%" stop-color="#f2a25e"/>
+    </linearGradient>
+    <linearGradient id="pouch" x2="8%" y2="100%">
+      <stop stop-color="#ffc68b"/>
+      <stop offset="100%" stop-color="#ec947c"/>
+    </linearGradient>
+
+    <g id="wheel">
+      <circle r="108" fill="#f9fcf0" fill-opacity=".58"
+              stroke="#253e44" stroke-width="12"/>
+      <circle r="107" fill="none" stroke="#536e72" stroke-width="2"/>
+      <circle r="99" fill="none" stroke="#7faaa7" stroke-width="3"/>
+      <path d="M-97 0H97 M0-97V97 M-69-69L69 69 M-69 69L69-69
+               M-90-37L90 37 M-90 37L90-37 M-37-90L37 90 M-37 90L37-90"
+            stroke="#618984" stroke-width="1.5" opacity=".72"/>
+      <path d="M-88-65A109 109 0 0 1-39-102"
+            fill="none" stroke="#819596" stroke-width="2" stroke-linecap="round"/>
+    </g>
+
+    <path id="frame" d="M244 450 366 351 430 450Z
+                        M366 351 585 331 599 371 430 450
+                        M599 371Q617 412 656 450"/>
+
+    <path id="body" d="M214 278
+      C249 284 270 263 294 249 C320 233 345 231 366 214
+      C387 196 390 158 407 134 C420 116 436 107 454 103
+      C451 97 442 91 433 89 C449 84 467 91 475 100
+      C473 93 468 87 463 83 C480 83 494 94 502 105
+      C525 116 536 137 529 158 C525 179 510 187 497 200
+      C483 216 485 240 471 265 C452 306 418 330 371 333
+      C310 338 262 316 214 278Z"/>
+
+    <path id="wing" d="M311 302
+      C326 294 334 285 342 270 C351 254 370 247 391 238
+      C419 226 438 222 457 227 C488 234 522 249 551 258
+      C571 265 588 264 600 268 C608 270 614 274 613 279
+      C613 283 609 286 605 283 C610 290 606 296 599 292
+      C602 300 595 302 589 295 C577 291 569 282 554 283
+      C516 286 486 270 455 275 C429 279 407 294 382 303
+      C358 312 333 312 311 302Z"/>
+
+    <clipPath id="body-clip"><use href="#body"/></clipPath>
+    <clipPath id="wing-clip"><use href="#wing"/></clipPath>
+  </defs>
+
+  <!-- 海岸与路面 -->
+  <rect width="900" height="620" fill="url(#sky)"/>
+  <circle cx="746" cy="115" r="74" fill="#fff7d8" opacity=".6"/>
+  <circle cx="746" cy="115" r="59" fill="#f9d784"/>
+  <g fill="none" stroke="#fffdf0" stroke-width="6" stroke-linecap="round" opacity=".85">
+    <path d="M110 162h74m-49 14h80m-21-14h17"/>
+    <path d="M703 236h71m-36 14h65"/>
+  </g>
+  <path d="M0 410C78 411 117 373 178 373S290 415 369 407
+           498 365 565 374 652 399 724 386 846 349 900 360V620H0Z"
+        fill="#bdddd5"/>
+  <path d="M0 456C118 424 168 430 251 449S409 473 492 449
+           640 417 715 438 835 428 900 418V620H0Z"
+        fill="#d6e8db"/>
+  <path d="M0 535C143 547 251 526 401 536S705 540 900 521V620H0Z"
+        fill="#f4e7c9"/>
+  <g fill="none" stroke="#87a8a0" stroke-width="3" stroke-linecap="round" opacity=".64">
+    <path d="M85 325h62m-33 14h48m-91 16h43"/>
+    <path d="M783 456h35m-17 12h54" opacity=".55"/>
+  </g>
+  <ellipse cx="451" cy="568" rx="323" ry="14" fill="#526d65" opacity=".14"/>
+  <ellipse cx="244" cy="566" rx="43" ry="4" fill="#526d65" opacity=".2"/>
+  <ellipse cx="656" cy="566" rx="43" ry="4" fill="#526d65" opacity=".2"/>
+  <path d="M82 586h103m539-1h84" fill="none" stroke="#c7b694"
+        stroke-width="2.5" stroke-linecap="round" opacity=".6"/>
+
+  <!-- 自行车 -->
+  <use href="#wheel" transform="translate(244 450)"/>
+  <use href="#wheel" transform="translate(656 450)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M244 437 430 426A24 24 0 0 1 430 474L244 463A13 13 0 0 1 244 437Z"
+          stroke="#36565a" stroke-width="4"/>
+    <path d="M244 437 430 426A24 24 0 0 1 430 474L244 463A13 13 0 0 1 244 437Z"
+          stroke="#90a6a1" stroke-width="1.5" stroke-dasharray="2 5"/>
+    <path d="M366 351 361 336M585 331 573 296Q568 282 581 281H619Q628 281 628 289"
+          stroke="#253e44" stroke-width="11"/>
+    <path d="M366 351 361 336M585 331 573 296Q568 282 581 281H605"
+          stroke="#c0d6cf" stroke-width="5"/>
+    <path d="M607 281H619Q628 281 628 289" stroke="#253e44" stroke-width="12"/>
+    <path d="M618 285C642 301 639 326 622 342Q610 354 615 378"
+          stroke="#3c5c60" stroke-width="2.2"/>
+    <use href="#frame" stroke="#253e44" stroke-width="17"/>
+    <use href="#frame" stroke="#249b88" stroke-width="11"/>
+    <path d="M248 445 360 354M375 347 580 329M440 442 594 370
+             M603 380Q622 420 650 442"
+          stroke="#8cdbc1" stroke-width="2.6"/>
+  </g>
+  <g fill="#c4d7ce" stroke="#253e44" stroke-width="3.5">
+    <circle cx="244" cy="450" r="9"/>
+    <circle cx="656" cy="450" r="9"/>
+  </g>
+  <path d="M312 329C324 324 340 329 355 332S383 330 396 333
+           C404 335 403 342 394 344C375 349 359 344 347 342
+           C333 340 322 344 313 338Q306 333 312 329Z"
+        fill="#263e46" stroke="#253e44" stroke-width="3"/>
+  <path d="M317 332Q332 330 349 335" fill="none" stroke="#6c8588"
+        stroke-width="2" stroke-linecap="round"/>
+
+  <!-- 踏板与脚蹼 -->
+  <g stroke="#253e44" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M430 450 386 408M369 411H410" fill="none" stroke-width="8"/>
+    <path d="M345 310C360 307 369 318 368 334L362 359
+             Q360 366 368 373L390 396Q398 392 403 397
+             Q411 396 412 401Q410 408 394 410L379 410
+             Q371 409 373 403L350 380Q339 369 341 355L342 328Q342 318 345 310Z"
+          fill="#cc8065" stroke-width="3"/>
+    <circle cx="430" cy="450" r="23" fill="#dcebe1" stroke-width="4"/>
+    <circle cx="430" cy="450" r="16" fill="none" stroke="#739593" stroke-width="2"/>
+    <path d="M430 436V464M418 443L442 457M418 457L442 443"
+          fill="none" stroke="#739593" stroke-width="2.5"/>
+    <path d="M430 450 474 492" fill="none" stroke-width="11"/>
+    <path d="M430 450 474 492" fill="none" stroke="#c0d6cf" stroke-width="5"/>
+    <path d="M451 495H504" fill="none" stroke-width="9"/>
+    <path d="M455 495H464" fill="none" stroke="#efc778" stroke-width="2.8"/>
+    <path d="M388 310C397 305 411 309 421 317L467 354
+             C478 363 479 374 476 389L468 464
+             C467 473 471 477 480 475Q492 472 497 478
+             Q499 480 496 483Q507 480 509 486
+             C510 493 488 496 467 494Q452 493 454 481L458 392
+             Q459 383 450 377L403 344C390 334 384 323 388 310Z"
+          fill="#f2aa7d" stroke-width="3.5"/>
+  </g>
+  <path d="M470 388 463 452M478 488Q487 483 496 483"
+        fill="none" stroke="#b96d56" stroke-width="2.4" stroke-linecap="round"/>
+
+  <!-- 鹈鹕 -->
+  <path d="M318 276C277 255 245 274 194 252C207 279 232 293 260 302
+           Q230 300 209 287C224 311 265 326 302 318L331 304Z"
+        fill="#4d6b75" stroke="#253e44" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M210 266Q233 282 264 286M225 301Q245 312 276 314"
+        fill="none" stroke="#90a9ac" stroke-width="2.4" stroke-linecap="round"/>
+
+  <use href="#body" fill="url(#plumage)"/>
+  <path d="M267 300C316 323 373 324 415 303C453 283 463 258 472 228
+           C480 202 487 189 515 174L548 167V349H264Z"
+        clip-path="url(#body-clip)" fill="#b1cec9" opacity=".52"/>
+  <use href="#body" fill="none" stroke="#253e44" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M281 273C307 250 353 249 372 230C397 207 397 171 416 146"
+        fill="none" stroke="#fffef7" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- 大嘴、喉囊与眼睛 -->
+  <g stroke="#253e44" stroke-width="3.3" stroke-linejoin="round">
+    <path d="M510 151C562 151 655 158 699 166Q721 169 726 177
+             C726 186 717 193 702 198C668 214 634 226 589 225
+             C549 224 518 213 507 192C500 180 499 168 502 159Q505 153 510 151Z"
+          fill="url(#pouch)"/>
+    <path d="M510 151C562 151 655 158 699 166Q721 169 726 177
+             Q726 185 717 190Q712 191 708 185
+             C654 180 587 179 536 181C518 182 504 174 502 167Q500 157 510 151Z"
+          fill="url(#bill)"/>
+  </g>
+  <path d="M537 193C559 209 598 219 637 211" fill="none" stroke="#bb6b5b"
+        stroke-width="2.5" stroke-linecap="round" opacity=".75"/>
+  <path d="M548 160Q618 161 685 171" fill="none" stroke="#fff0bd"
+        stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="528" cy="163" rx="4.5" ry="2" fill="#9e5f4a"/>
+  <path d="M472 137C475 128 483 125 492 128Q505 132 500 145
+           C492 151 480 150 474 144Z" fill="#efcf8e"/>
+  <path d="M476 121Q486 116 495 122" fill="none" stroke="#253e44"
+        stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="489" cy="137.5" r="8.5" fill="#fffdf2" stroke="#253e44" stroke-width="2"/>
+  <circle cx="491" cy="138" r="5.3" fill="#253e44"/>
+  <circle cx="493" cy="135.7" r="1.7" fill="#fffdf2"/>
+
+  <!-- 扶着车把的翅膀 -->
+  <use href="#wing" fill="url(#wing-feathers)"/>
+  <path d="M307 305C352 300 378 271 431 263C395 302 371 325 314 325Z"
+        clip-path="url(#wing-clip)" fill="#799ca3" opacity=".58"/>
+  <use href="#wing" fill="none" stroke="#253e44" stroke-width="3.5" stroke-linejoin="round"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M337 300Q367 292 390 276M362 305Q395 296 417 277"
+          stroke="#5e838a" stroke-width="2.4"/>
+    <path d="M404 242Q435 229 456 233Q493 243 516 253"
+          stroke="#fffdf4" stroke-width="3.5"/>
+    <path d="M596 276Q601 277 605 283M591 285Q596 288 599 292"
+          stroke="#69888b" stroke-width="1.8"/>
+  </g>
+</svg>

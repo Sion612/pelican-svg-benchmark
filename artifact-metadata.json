@@ -1,0 +1,120 @@
+[
+  {
+    "id": "01",
+    "dimensions": "800 \u00d7 600",
+    "viewBox": "0 0 800 600",
+    "bytes": 27371,
+    "animation_elements": 0,
+    "smil_animation_elements": 0,
+    "css_keyframes": 0,
+    "has_css_animation": false,
+    "animation_types": [],
+    "xml_well_formed": true,
+    "local_references_valid": true,
+    "sha256": "04f9f055492b750cc588ac6c52181e5a1e6f0ccd55e4c84433683c9498548e5f"
+  },
+  {
+    "id": "02",
+    "dimensions": "800 \u00d7 560",
+    "viewBox": "0 0 800 560",
+    "bytes": 24276,
+    "animation_elements": 0,
+    "smil_animation_elements": 0,
+    "css_keyframes": 0,
+    "has_css_animation": false,
+    "animation_types": [],
+    "xml_well_formed": true,
+    "local_references_valid": true,
+    "sha256": "16ea12d91eb7382a741de6d08613b22d065750484ffc58e804b2f4537b3c386d"
+  },
+  {
+    "id": "03",
+    "dimensions": "800 \u00d7 600",
+    "viewBox": "0 0 800 600",
+    "bytes": 26892,
+    "animation_elements": 11,
+    "smil_animation_elements": 11,
+    "css_keyframes": 0,
+    "has_css_animation": false,
+    "animation_types": [
+      "SMIL"
+    ],
+    "xml_well_formed": true,
+    "local_references_valid": true,
+    "sha256": "34db4400a5880d39a184c93c06e21fd7e49fa11df9c0cdd5609dfe1a04f73bf0"
+  },
+  {
+    "id": "04",
+    "dimensions": "800 \u00d7 600",
+    "viewBox": "0 0 400 300",
+    "bytes": 8279,
+    "animation_elements": 6,
+    "smil_animation_elements": 6,
+    "css_keyframes": 0,
+    "has_css_animation": false,
+    "animation_types": [
+      "SMIL"
+    ],
+    "xml_well_formed": true,
+    "local_references_valid": true,
+    "sha256": "6b66f5bc401341a6464f4b8cf1dd6425087daf5c36ff5377bab6c8f8b12c4fb5"
+  },
+  {
+    "id": "05",
+    "dimensions": "800 \u00d7 540",
+    "viewBox": "0 0 800 540",
+    "bytes": 11209,
+    "animation_elements": 0,
+    "smil_animation_elements": 0,
+    "css_keyframes": 1,
+    "has_css_animation": true,
+    "animation_types": [
+      "CSS"
+    ],
+    "xml_well_formed": true,
+    "local_references_valid": true,
+    "sha256": "80257c6bb456ea709e0c7e95ec3de06b84911948d7806ba2c2077a00a117728a"
+  },
+  {
+    "id": "06",
+    "dimensions": "900 \u00d7 620",
+    "viewBox": "0 0 900 620",
+    "bytes": 10235,
+    "animation_elements": 0,
+    "smil_animation_elements": 0,
+    "css_keyframes": 0,
+    "has_css_animation": false,
+    "animation_types": [],
+    "xml_well_formed": true,
+    "local_references_valid": true,
+    "sha256": "c45596cabf72d57145ca5bae2a894baaf15766d721fcef25785fc0987b345bfd"
+  },
+  {
+    "id": "07",
+    "dimensions": "1000 \u00d7 760",
+    "viewBox": "0 0 1000 760",
+    "bytes": 10529,
+    "animation_elements": 0,
+    "smil_animation_elements": 0,
+    "css_keyframes": 0,
+    "has_css_animation": false,
+    "animation_types": [],
+    "xml_well_formed": true,
+    "local_references_valid": true,
+    "sha256": "40702f5c8103a0c9d7b2c2cbeccc70a466599aeaa7c5b3f3253c6b835f050522"
+  },
+  {
+    "id": "08",
+    "dimensions": "960 \u00d7 800",
+    "viewBox": "0 0 960 800",
+    "bytes": 12670,
+    "animation_elements": 0,
+    "smil_animation_elements": 0,
+    "css_keyframes": 0,
+    "has_css_animation": false,
+    "animation_types": [],
+    "xml_well_formed": true,
+    "local_references_valid": true,
+    "sha256": "1eb95452b5dfb3b1cfec0d27d8b62e84b9aaac1528f1c813a13963cd4070ceb4"
+  }
+]
